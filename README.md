@@ -10,5 +10,5 @@
 - [Место](https://tankievmagomed.github.io/mesto/) — интерактивная галерея на чистом JS
 - [Путешествия по России](https://tankievmagomed.github.io/russian-travel/) — адаптивная вёрстка
 
-**Контакты:**. 
+**Контакты:** 
 📬 Telegram: [@tankievmi](https://t.me/tankievmi) · ✉️ Email: [tankievmi@bk.ru](mailto:tankievmi@bk.ru)
